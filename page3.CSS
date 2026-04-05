@@ -1,0 +1,40 @@
+/* Body */
+body {
+    font-family: 'Tahoma', sans-serif;
+    font-size: medium;
+    color: darkslategray;
+    background-color: lightyellow;
+}
+
+/* Header */
+header h1 {
+    color: darkorange;
+    font-weight: bold;
+}
+
+/* Navigation */
+nav a {
+    color: teal;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: medium;
+}
+
+/* Main content */
+main p {
+    color: darkgreen;
+    font-weight: normal;
+}
+
+main blockquote {
+    color: maroon;
+    font-style: italic;
+}
+
+/* Footer */
+footer {
+    background-color: darkcyan;
+    color: white;
+    font-weight: bold;
+    font-family: 'Georgia', serif;
+}

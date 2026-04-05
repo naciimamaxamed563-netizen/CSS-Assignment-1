@@ -1,0 +1,60 @@
+/* Body */
+body {
+    font-family: 'Verdana', sans-serif;
+    font-size: 16px;
+    color: #101010; /* dark gray text */
+    background-color: #f0f8ff; /* light azure */
+}
+
+/* Header */
+header h1 {
+    color: #ff5722; /* vibrant orange */
+    font-weight: bold;
+}
+
+/* Navigation */
+nav {
+    background-color: #673ab7; /* deep purple */
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    color: #e0f7fa; /* light cyan */
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #ffc107; /* bright amber */
+    text-decoration: underline;
+}
+
+/* Main content */
+main h2 {
+    color: #c62828; /* strong red */
+    text-align: center;
+}
+
+main p {
+    color: #00796b; /* teal */
+    line-height: 1.5;
+    font-size: 16px;
+}
+
+main blockquote {
+    color: #283593; /* indigo */
+    font-style: italic;
+    border-left: 3px solid #283593;
+    padding-left: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #0097a7; /* cyan */
+    color: #ffffff;
+    font-weight: bold;
+    text-align: center;
+    font-family: 'Georgia', serif;
+}

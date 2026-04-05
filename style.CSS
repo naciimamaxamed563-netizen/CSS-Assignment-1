@@ -1,0 +1,62 @@
+/* Body */
+body {
+    margin: 0;
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    color: blue;
+}
+
+header h2 {
+    color: black;
+}
+
+/* Navigation */
+nav {
+    background-color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    margin: 10px;
+    text-decoration: none;
+    color: purple;
+    font-weight: bold;
+}
+
+/* Main */
+main {
+    padding: 20px;
+}
+
+main p {
+    color: green;
+}
+
+main h3 {
+    background-color: yellow;
+    padding: 5px;
+}
+
+ul {
+    color: purple;
+}
+
+/* Footer */
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}

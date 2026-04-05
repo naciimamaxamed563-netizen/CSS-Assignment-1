@@ -1,0 +1,45 @@
+/* Body */
+body {
+    background-color: #FFF8DC;  /* cream background */
+    font-family: 'Verdana', sans-serif;
+    font-size: medium;
+}
+
+/* Header */
+header h1 {
+    color: #FF4500;  /* orange-red */
+}
+
+header h2 {
+    color: #2E8B57;  /* sea green */
+}
+
+/* Navigation */
+nav {
+    background-color: #F0E68C;  /* khaki */
+}
+
+nav a {
+    color: #8A2BE2;  /* blue violet */
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Main */
+main p {
+    color: #DC143C;  /* crimson */
+}
+
+main h3 {
+    background-color: #ADFF2F;  /* green yellow */
+}
+
+ul {
+    color: #FF69B4;  /* hot pink */
+}
+
+/* Footer */
+footer {
+    background-color: #20B2AA;  /* light sea green */
+    color: white;
+}
